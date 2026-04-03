@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/ata/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ata/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/licitacao/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/licitacao/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mapa-de-preco/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mapa-de-preco/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/planejamento/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/planejamento/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
